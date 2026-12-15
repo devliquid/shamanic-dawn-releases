@@ -10,6 +10,8 @@ Free, with no ads and nothing to buy. Made for friends and family.
 
 **Or the .zip:** download `GodTheBeginning-<version>-win-x64.zip`, unzip it into a folder you can write to (for example Documents\God, the Beginning) and run `GodTheBeginning.exe`.
 
+**Linux:** download `GodTheBeginning-<version>-x86_64.AppImage`, make it runnable (right-click → Properties → Permissions → "Allow executing", or `chmod +x GodTheBeginning-*.AppImage`) and double-click it. It works on any 64-bit distro with OpenGL 4.5 or Vulkan graphics and updates itself in place.
+
 Windows may warn that the game is from an unknown publisher: choose **More info → Run anyway**.
 
 The game updates itself: when a new version is out, the title screen and About offer to install it.
